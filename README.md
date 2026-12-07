@@ -39,9 +39,9 @@
 ## 📊 GitHub Stats
 
 <!-- profile:stats -->
-<a href="https://github.com/sosadtsia"><img src="./assets/stats.png?v=45bc2e6df7e5" alt="GitHub stats" width="495" /></a>
+<a href="https://github.com/sosadtsia"><img src="./assets/stats.png?v=821ec053cb4e" alt="GitHub stats" width="495" /></a>
 <a href="https://github.com/sosadtsia"><img src="./assets/languages.png?v=e4cea9bedf54" alt="Top languages" width="320" /></a>
-<a href="https://github.com/sosadtsia"><img src="./assets/streak.png?v=74b340d5f30a" alt="Contribution streak" width="495" /></a>
+<a href="https://github.com/sosadtsia"><img src="./assets/streak.png?v=d33fa95e2a85" alt="Contribution streak" width="495" /></a>
 <!-- /profile:stats -->
 
 ## 🔗 Connect With Me
